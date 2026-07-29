@@ -25,7 +25,6 @@ This repository is meant as a compact inspection point for cryogenic I-V / IVC a
 
 | Path | What to inspect | Why it matters |
 |---|---|---|
-| `figures/README.md` | visual index | fastest portfolio entry point |
 | `notebooks/README.md` | notebook purpose and rerun status | separates clean analysis notebooks from legacy lab scripts |
 | `notebooks/01_chip_characterization.ipynb` | IVC / chip characterization | cryogenic I-V and critical-current asymmetry workflow |
 | `notebooks/02_sine_drive_rectification.ipynb` | deterministic sine-drive rectification | measured IVC → `Vdc(Iac)` |
