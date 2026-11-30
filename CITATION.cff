@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "For published scientific results, cite the article below. For specific archived material, also identify the document, page, and repository revision."
+title: "Josephson diodes and experimental instrumentation: Alireza Jozani's research archive"
+authors:
+  - family-names: Jozani
+    given-names: Alireza
+repository-code: "https://github.com/jloOop/Master-Thesis-Tuebingen-and-Beyond--"
+url: "https://github.com/jloOop/Master-Thesis-Tuebingen-and-Beyond--"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Schmid
+      given-names: Christoph
+    - family-names: Jozani
+      given-names: Alireza
+    - family-names: Kleiner
+      given-names: Reinhold
+    - family-names: Koelle
+      given-names: Dieter
+    - family-names: Goldobin
+      given-names: Edward
+  title: "YBa₂Cu₃O₇ Josephson diode fabricated by focused-helium-ion-beam irradiation"
+  journal: "Physical Review Applied"
+  volume: "24"
+  issue: "1"
+  start: "014041"
+  year: 2025
+  month: 7
+  doi: "10.1103/vqhx-16ss"
+  url: "https://doi.org/10.1103/vqhx-16ss"
+  notes: "Christoph Schmid and Alireza Jozani contributed equally."

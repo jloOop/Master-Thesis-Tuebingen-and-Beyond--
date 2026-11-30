@@ -1,20 +1,16 @@
-# Instrumentation and cryogenic measurement documentation
+# Measurement systems and cryogenic instrumentation
 
-This directory collects documentation for the laboratory measurement chain used
-around the YBCO Josephson diode/ratchet project.
+This part of the archive documents the practical experimental work surrounding the YBCO Josephson-diode project: mechanical and PCB design, instrument configurations, Python acquisition and diagnosis of measurement-chain noise.
 
-The material here is documentation-level context, not raw numerical data. It
-includes noise-chain analysis, cryogenic dipstick design, PCB/mechanical
-documentation, and setup-level notes relevant to Josephson-ratchet measurements.
+## Where to start
 
-## Contents
+| Interest | Read | Evidence |
+|---|---|---|
+| Cryogenic hardware | [DC dipstick design](dc-dipstick/README.md) | Autodesk Inventor views, dimensioned drawings, PCB routing, components and the stated assembly status. |
+| Readout and noise analysis | [May 2025 noise study](noise-characterization/README.md) | ADC, amplifier, current-source, generator, resistor and dipstick configurations, with signal and spectral comparisons. |
+| Source versions and summaries | [Noise-experiment preparation](../future-noise-operation/README.md) | Original and annotated slide versions, plus the extracted summary CSV. |
+| Python measurement workflows | [Acquisition scripts](../../legacy/README.md) | Instrument commands, two-channel acquisition, repeated trials, signal processing and saved arrays. |
 
-- `noise-characterization/`: external noise identification and noise-budget
-  documentation for ADC, voltage amplifier, current source, generator, resistor,
-  and dipstick configurations.
-- `dc-dipstick/`: DC cryogenic dipstick design, PCB routing, mechanical drawings,
-  CAD renders, and assembly photographs.
+The hardware documents show design and experimental development. The noise presentation records comparisons under specific configurations; its quantities depend on gain, bandwidth and measurement setup. The [summary CSV](../future-noise-operation/Noise_Summary.csv) is a transcription of presentation values, not raw acquisition data or a calibrated system-wide noise budget.
 
-For machine-readable summaries extracted from the noise slides, see:
-
-- `data/processed/noise-budget/`
+For the relationship to the master's project and later doctoral work, see [contributions and evidence](../../EVIDENCE_FOR_RECRUITERS.md). Read [reproducibility notes](../../REPRODUCIBILITY.md) before running acquisition code or reusing numerical estimates.

@@ -1,19 +1,18 @@
-# Notebooks
+# Archived analysis and acquisition notebooks
 
+These notebooks preserve the source code and saved figures from the experimental research workflow. Open them on GitHub to inspect the work without installing software or running cells. For the scientific context, start with the [MSc thesis](../docs/thesis/Alireza_Jozani_MSc_Thesis_2023.pdf) and [publication guide](../docs/paper/README.md).
 
-This folder contains the main clean notebook entry points for inspecting the thesis-era YBCO Josephson-ratchet analysis workflow.
+## What each notebook contains
 
-| Notebook | Purpose | Notes |
+| Notebook | Work documented | Current status |
 |---|---|---|
-| `01_chip_characterization.ipynb` | Chip / IVC / critical-current characterization | Main entry point for cryogenic I-V and critical-current asymmetry analysis. |
-| `02_sine_drive_rectification.ipynb` | Deterministic sine-drive rectification | Uses measured asymmetric IVCs to evaluate quasistatic rectification behavior. |
-| `03_gaussian_drive_rectification.ipynb` | Quasistatic Gaussian/noise-drive rectification | Calculates stochastic-drive rectification, power, and efficiency from measured IVCs. |
-| `04_noise_signal_tests.ipynb` | Noise-signal tests and preparation | Supporting exploratory notebook for follow-up signal/noise analysis. |
+| [01 — Chip characterization](01_chip_characterization.ipynb) | Exponential fit of critical-current density against irradiation dose for junctions D19–D30, using embedded numerical values. | One saved figure. All fit inputs are embedded; historical axis labels need checking against the thesis. This notebook does not extract critical-current asymmetry versus magnetic field. |
+| [02 — Sine-drive rectification](02_sine_drive_rectification.ipynb) | Interpolation of measured current–voltage characteristics, quasistatic sinusoidal-drive calculations, and comparison with measured rectification and load-dependent power/efficiency. | Two saved figures. The input IVC and eight experimental comparison files are absent from the current checkout. |
+| [03 — Gaussian-drive rectification](03_gaussian_drive_rectification.ipynb) | Gaussian-weighted averaging of a measured IVC to calculate rectified voltage, input/output power and efficiency. | One saved composite figure. The IVC input is absent; local output paths and numerical settings require review before execution. These are calculations, not a record of completed direct external-noise operation. |
+| [04 — Noise-signal tests](04_noise_signal_tests.ipynb) | Sampling-rate sweeps, signal statistics, Fourier analysis and autocorrelation in the laboratory measurement chain. | Sixteen saved figures. The code controls a Rigol generator and acquires NI-DAQ signals; it requires the original hardware configuration and review before use. |
 
-## Reproducibility note
+## How to read the archive
 
-These notebooks are intended primarily as public, inspectable analysis workflows. Some cells may depend on local paths, saved data files, or thesis-era data organization. If a notebook references original laboratory paths, treat it as historical/reproducibility-context material rather than a standalone software package.
+The saved outputs show the historical analysis record. They do not establish that the current cells reproduce those outputs in a fresh environment. The source and outputs have been retained together for traceability.
 
-## Interpretation
-
-The notebooks support analysis and documentation claims. They should not be used to claim production software engineering, full automated measurement-control ownership, or completed final direct noise-driven Josephson-ratchet operation.
+See [Reproducibility and data availability](../REPRODUCIBILITY.md) for missing inputs, software dependencies, hardware requirements and specific numerical caveats. Additional theory illustrations and laboratory scripts are in the [legacy archive](../legacy/README.md).

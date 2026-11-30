@@ -1,60 +1,21 @@
-# Experimental R&D highlights
+# Experimental research review — November 2024
 
-This folder collects selected experimental review material from the Tübingen
-Josephson-ratchet project.
+The **[23-page experimental review](tuebingen_josephson_ratchet_experimental_review.pdf)** gives a visual account of the Josephson-diode project and its later experimental development. It brings together device geometry, measured response, analysis, preliminary noise observations and sample-layout work.
 
-The material highlights the experimental and hardware-facing part of the work:
-device geometry, pre-fabrication concepts, Josephson-ratchet measurement
-results, I-V characterization, critical-current asymmetry, AC/noise
-rectification context, and cryogenic measurement infrastructure.
+## Suggested reading
 
-## Main document
+| PDF pages | What to inspect |
+|---|---|
+| 4–7 | Device geometry, current–voltage behavior, critical-current asymmetry and rectification context. |
+| 10–13 | Preliminary low-voltage observations and the noise-investigation motivation. |
+| 15–22 | Revised device layouts, processing diagrams, micrographs and sample-characterization material. |
 
-- `tuebingen_josephson_ratchet_experimental_review.pdf`
+The measured critical-current plots use coil current where indicated by their axes. The later pages provide concrete evidence of layout redesign and documented sample-processing work; they do not assign every fabrication step to one person.
 
-Selected review slides from the Tübingen experimental project. The slides
-document the experimental development path around YBCO Josephson diode/ratchet
-devices, including device geometry, measurement results, pre-fabrication
-reasoning, and laboratory context.
+The slides are a historical project record and include early interpretations of the noise observations. [Research scope](../../PROJECT_SCOPE.md) explains the unresolved signal origin and distinguishes those hypotheses from established device results.
 
-## Related documentation
+## Follow the work
 
-- [`../future-noise-operation/`](../future-noise-operation/)
-  Follow-up setup-characterization material prepared for future direct
-  noise-driven Josephson-ratchet operation.
+For the full scientific treatment, read the [master's thesis](../thesis/Alireza_Jozani_MSc_Thesis_2023.pdf) and [publication guide](../paper/README.md). The [May 2025 noise study](../instrumentation/noise-characterization/README.md) and [dipstick design record](../instrumentation/dc-dipstick/README.md) document the subsequent instrumentation effort.
 
-- [`../instrumentation/dc-dipstick/`](../instrumentation/dc-dipstick/)
-  DC cryogenic dipstick design, CAD renders, mechanical drawings, PCB layout,
-  fabricated parts, and assembly photographs.
-
-## Relation to the publication
-
-This material is connected to the MSc thesis-era work that contributed to the
-Physical Review Applied paper:
-
-Christoph Schmid<sup>*</sup>, Alireza Jozani<sup>*</sup>, Reinhold Kleiner,
-Dieter Koelle, Edward Goldobin, "Josephson diode fabricated by
-focused-helium-ion-beam irradiation," Physical Review Applied 24, 014041
-(2025).
-
-<sup>*</sup>Equal contribution.
-
-## Scope and contribution note
-
-This folder documents selected experimental R&D material from the Tübingen
-Josephson-ratchet project. The material reflects my thesis-era contribution to
-the project, including device-geometry understanding, I-V and critical-current
-analysis, AC/noise-rectification calculations, setup-level noise considerations,
-and cryogenic measurement-infrastructure work.
-
-The final published Physical Review Applied paper was a collaborative
-experimental project. Fabrication, He-FIB writing, and parts of the final
-measurement campaign involved other group members and collaborators, in
-particular Christoph Schmid. The present repository is therefore not intended to
-claim that every fabrication or measurement step in the final paper was carried
-out by me personally. It is intended to document the analysis, experimental
-preparation, instrumentation context, and thesis-era material connected to my
-contribution.
-
-The journal paper should be cited for the final published scientific results.
-This folder is intended as supporting experimental R&D documentation.
+The [contribution guide](../../EVIDENCE_FOR_RECRUITERS.md) connects this evidence to Alireza Jozani's work and the collaborative publication. Selected excerpts with source-page captions are available in the [figure gallery](../../figures/README.md).

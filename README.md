@@ -1,131 +1,46 @@
-# Master Thesis Tübingen and Beyond — YBCO Josephson Ratchet Portfolio
+# Josephson diodes and experimental instrumentation
 
-Public superconducting-device R&D portfolio archive connected to MSc-era YBCO Superconducting diode / Josephson-ratchet work at the University of Tübingen and later setup-level readout/instrumentation documentation.
+**Alireza Jozani · University of Tübingen**
 
-This repository is meant as a compact inspection point for cryogenic I-V / IVC analysis, `Ic(H)` / `Ic(Icoil)` asymmetry extraction, AC-drive and quasistatic Gaussian/noise-drive rectification calculations from measured IVCs, loaded-ratchet `Pout` / `Pin` / `η` analysis, measurement-chain reasoning, and cryogenic dipstick documentation.
+Master's research completed in 2023 and experimental doctoral research in 2023–2025.
 
-## Visual overview
+This repository documents my work on superconducting Josephson diodes, the analysis of their rectification behavior, and the measurement systems developed for subsequent noise experiments. It brings together a master's thesis, research reports, instrument documentation, and historical Python notebooks and acquisition scripts.
 
-| Area | What it shows | Fast entry point |
+**Start here:** [Contributions and evidence](EVIDENCE_FOR_RECRUITERS.md) · [Selected figures](figures/README.md) · [Document guide](docs/README.md)
+
+## Research and practical contributions
+
+| Area | Work documented here | Read the evidence |
 |---|---|---|
-| Device characterization | `Ic(Icoil)`, asymmetric IVCs, `Ic+`/`Ic−`, optimum-field asymmetry, and `Vdc(Iac)` context. | `notebooks/01_chip_characterization.ipynb ; 02_sine_drive_rectification.ipynb`; `docs/experimental-rd-highlights/` |
-| Rectification calculations | Measured asymmetric IVC → deterministic sine-drive rectification and loaded-ratchet `Pout` / `Pin` / `η`. | `notebooks/02_sine_drive_rectification.ipynb` |
-| Gaussian/noise-drive calculations | Quasistatic Gaussian/noise-drive rectification calculated from measured IVCs; not final direct external-noise operation. | `notebooks/03_gaussian_drive_rectification.ipynb`; `docs/future-noise-operation/` |
-| Readout and instrumentation | ADC/noise-chain FFT/PSD diagnostics, current-source / voltage-amplifier / generator context, and cryogenic dipstick documentation. | `docs/instrumentation/`; `docs/instrumentation/noise-characterization/`; `docs/instrumentation/dc-dipstick/` |
+| **Superconducting devices** | Cryogenic current–voltage measurements and analysis of critical-current asymmetry in YBCO Josephson junctions. | [Thesis, Chs. 3–4](docs/thesis/Alireza_Jozani_MSc_Thesis_2023.pdf) and [experimental review](docs/experimental-rd-highlights/README.md) |
+| **Numerical analysis** | Rectified voltage, load response, power, and efficiency calculated from measured current–voltage curves for sinusoidal and quasistatic Gaussian drives. | [Analysis notebooks](notebooks/README.md) |
+| **Measurement automation and noise diagnostics** | Python instrument control and data acquisition; comparison of ADC, amplifier, current-source, generator, resistor, and dipstick contributions. | [Noise characterization](docs/instrumentation/noise-characterization/README.md) and [acquisition scripts](legacy/README.md) |
+| **Cryogenic instrumentation** | DC dipstick and matching PCB design, with CAD views, mechanical drawings, routing, and hardware documentation. | [Dipstick design record](docs/instrumentation/dc-dipstick/README.md) |
 
-## Key outputs and symbols
+## Publication
 
-- **Device:** YBCO Josephson diode / Josephson ratchet using in-line Josephson-junction geometry.
-- **Core measured objects:** cryogenic IVC / I-V curves; `Ic+`, `Ic−`; `Ic(H)` / `Ic(Icoil)`; rectified `Vdc(Iac)`.
-- **Publication-reported figures of merit:** critical-current asymmetry `A ≈ 7`, rectified voltage up to `212 µV`, output power up to `0.2 nW`, thermodynamic efficiency up to about `75%`, essential device area around `1 µm²`.
-- **Power/efficiency quantities:** `Pout = Vdc · Idc`, `Pin = (1/T)∫V(t)I(t)dt`, `η = -Pout/Pin`.
-- **Noise boundary:** Gaussian/noise-drive material here is quasistatic calculation and setup/readout preparation; it is not a claim that a final direct external-noise Josephson-ratchet experiment was completed.
+Christoph Schmid<sup>∗</sup>, **Alireza Jozani**<sup>∗</sup>, Reinhold Kleiner, Dieter Koelle, and Edward Goldobin, **“YBa₂Cu₃O₇ Josephson diode fabricated by focused-helium-ion-beam irradiation,”** *Physical Review Applied* **24**, 014041 (2025).
 
-## Start here
+**[Published article](https://doi.org/10.1103/vqhx-16ss)** · [Preprint and citation details](docs/paper/README.md)
 
-| Path | What to inspect | Why it matters |
-|---|---|---|
-| `notebooks/README.md` | notebook purpose and rerun status | separates clean analysis notebooks from legacy lab scripts |
-| `notebooks/01_chip_characterization.ipynb` | IVC / chip characterization | cryogenic I-V and critical-current asymmetry workflow |
-| `notebooks/02_sine_drive_rectification.ipynb` | deterministic sine-drive rectification | measured IVC → `Vdc(Iac)` |
-| `notebooks/03_gaussian_drive_rectification.ipynb` | quasistatic Gaussian/noise-drive calculation | measured IVC → stochastic-drive `Vdc`, `Pout`, `Pin`, `η` |
-| `notebooks/04_noise_signal_tests.ipynb` | exploratory noise-signal tests | supporting setup/noise-analysis context |
-| `docs/paper/` | publication context | final scientific citation and DOI |
-| `docs/thesis/` | MSc thesis | full thesis-era scientific context |
-| `docs/experimental-rd-highlights/` | selected review slides | device geometry, IVC, rectification, fabrication context |
-| `docs/instrumentation/` | noise-chain and dipstick documentation | measurement-chain / instrumentation evidence |
-| `docs/future-noise-operation/` | setup-level noise-readout preparation | planned follow-up operation context, not final device-operation proof |
-| `PROJECT_SCOPE.md` | claim boundaries | what this repo can and cannot support |
-| `EVIDENCE_FOR_RECRUITERS.md` | recruiter/hiring-manager evidence map | safe public evidence summary |
+<sup>∗</sup>Christoph Schmid and Alireza Jozani contributed equally.
 
-## Publication connection
+The collaborative study reports a critical-current asymmetry of approximately **7**, rectified voltage up to **212 µV**, output power up to **0.2 nW**, and thermodynamic efficiency up to **75%**. These are publication-level results at the conditions specified in the article; the maxima need not occur at the same operating point. The [contribution guide](EVIDENCE_FOR_RECRUITERS.md) connects my work to the underlying documents.
 
-C. Schmid*, A. Jozani*, R. Kleiner, D. Koelle, and E. Goldobin, **“YBa₂Cu₃O₇ Josephson diode fabricated by focused-helium-ion-beam irradiation,”** *Physical Review Applied* **24**, 014041 (2025), DOI `10.1103/vqhx-16ss`.
+## A visual starting point
 
-`*` Equal contribution.
+[![Josephson-ratchet A22: critical current versus coil current, asymmetric current–voltage response, and rectified voltage.](figures/critical-current-asymmetry.png)](figures/README.md)
 
-## Representative workflows
+*Device-response overview from the November 2024 experimental review, PDF p. 5. The left panel uses coil current on its horizontal axis. See the [figure gallery](figures/README.md) for source pages, interpretation, rectification calculations, and instrumentation images.*
 
-### 1. Cryogenic IVC and critical-current asymmetry
+## How the work fits together
 
-The chip-characterization workflow examines cryogenic I-V / IVC data, extracts positive and negative critical currents, and identifies magnetic-field / coil-current working points with strong critical-current asymmetry.
+The **master's project** established the device-characterization and rectification work documented in the 2023 thesis and connected to the 2025 publication. The **experimental PhD phase** extended this work through measurement automation, noise-source characterization, and preparation for controlled noise-driven experiments. My doctoral research subsequently moved to theoretical and computational physics in 2025.
 
-### 2. Deterministic AC-drive rectification
+The archive distinguishes measured device results, calculations based on measured curves, and later setup-development work. Direct controlled external-noise operation was a follow-up objective; the available record documents its preparation. See [research scope and timeline](PROJECT_SCOPE.md) for details.
 
-The sine-drive workflow uses measured asymmetric IVCs to calculate rectified DC voltage curves under quasistatic sinusoidal drive and loaded-ratchet operation.
+## Reading and reusing the archive
 
-### 3. Gaussian/noise-drive calculations
+The PDFs and saved notebook outputs can be inspected on GitHub without installing software. For full documents, page pointers, and the relationship between source versions, use the [document guide](docs/README.md).
 
-The Gaussian/noise-drive workflow evaluates quasistatic rectification, output power, input power, and efficiency from measured IVCs under stochastic-drive assumptions.
-
-### 4. Measurement-chain preparation
-
-The instrumentation and future-noise-operation folders document setup-level noise-source identification, ADC / generator / current-source / voltage-amplifier configurations, resistor and dipstick noise diagnostics, and cryogenic measurement hardware context.
-
-## Repository map
-
-```text
-.
-├── README.md
-├── PROJECT_SCOPE.md
-├── EVIDENCE_FOR_RECRUITERS.md
-├── requirements.txt
-├── figures/
-│   ├── README.md
-│   ├── 01_ivc_ic_asymmetry_overview.png
-│   ├── 02_sine_drive_rectification.png
-│   ├── 03_gaussian_noise_drive_calculation.png
-│   ├── 04_noise_chain_fft_psd_summary.png
-│   └── 05_dc_dipstick_cad_render.png
-├── notebooks/
-│   ├── README.md
-│   ├── 01_chip_characterization.ipynb
-│   ├── 02_sine_drive_rectification.ipynb
-│   ├── 03_gaussian_drive_rectification.ipynb
-│   └── 04_noise_signal_tests.ipynb
-├── docs/
-│   ├── paper/
-│   ├── thesis/
-│   ├── experimental-rd-highlights/
-│   ├── instrumentation/
-│   └── future-noise-operation/
-├── legacy/
-└── src/josephson_ratchet/
-```
-
-## Minimal local setup
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-jupyter lab
-```
-
-The notebooks are public inspection and research-analysis material. Some notebook cells may still depend on thesis-era data paths or local saved data. Legacy acquisition scripts may require original lab hardware and are not a maintained instrument-control package.
-
-## Scope and contribution boundaries
-
-This repository supports claims about superconducting-device analysis, cryogenic I-V / IVC interpretation, critical-current asymmetry, rectification calculations, loaded-ratchet output/input power, thermodynamic efficiency, measurement-chain reasoning, and cryogenic/instrumentation documentation.
-
-It should **not** be used to claim sole fabrication ownership, sole He-FIB operation, full cleanroom process ownership, completed final direct noise-driven Josephson-ratchet operation, production software engineering, commercial instrument-control software, custom low-noise amplifier design, full RF/microwave engineering ownership, certified electronics design, full cryostat design, or industrial quantum-device production ownership.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Before running code, read the [reproducibility notes](REPRODUCIBILITY.md): some analysis inputs are absent, and the acquisition notebook and scripts access laboratory hardware. Original research files and their existing paths are retained.

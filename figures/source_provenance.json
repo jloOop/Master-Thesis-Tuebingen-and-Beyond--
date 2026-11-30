@@ -1,0 +1,107 @@
+{
+  "path_base": "repository root",
+  "page_numbering": "one-based PDF pages unless printed_page is specified",
+  "description": "Source figures rendered to PNG. Crop boxes isolate complete figures or remove margins; plotted data, axes, labels and legends are preserved.",
+  "figures": [
+    {
+      "image": "figures/critical-current-asymmetry.png",
+      "source_pdf": "docs/experimental-rd-highlights/tuebingen_josephson_ratchet_experimental_review.pdf",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      "transform": {
+        "operation": "render source page crop to PNG",
+        "scale": 2.0,
+        "coordinate_origin": "top-left",
+        "coordinate_unit": "PDF point (1/72 inch)"
+      },
+      "source_sha256": "398fe616667c8e08b837197ef0e6d0c67f05f6c04f7e6126aef7de5e6bc811c4",
+      "image_sha256": "4faadbada62126cdeea68fea351bdab65bd2448f93bde454f13acca98b48577a"
+    },
+    {
+      "image": "figures/deterministic-ratchet-performance.png",
+      "source_pdf": "docs/paper/2408.01521v1.pdf",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        325.0,
+        50.0,
+        555.0,
+        599.0
+      ],
+      "transform": {
+        "operation": "render source page crop to PNG",
+        "scale": 3.0,
+        "coordinate_origin": "top-left",
+        "coordinate_unit": "PDF point (1/72 inch)"
+      },
+      "source_sha256": "cb101d9821300b1cbb7b5c58875d49f54a4623f95bc97f2c6b48e1c3d3b906a9",
+      "image_sha256": "5dd8fdca20f35d0778191b23f1a05bff44065af0960ff5b2d7dcdb523ceaee3f",
+      "figure": "3"
+    },
+    {
+      "image": "figures/calculated-gaussian-rectification.png",
+      "source_pdf": "docs/thesis/Alireza_Jozani_MSc_Thesis_2023.pdf",
+      "pdf_page": 61,
+      "crop_pdf_points": [
+        145.0,
+        326.0,
+        501.0,
+        510.0
+      ],
+      "transform": {
+        "operation": "render source page crop to PNG",
+        "scale": 3.0,
+        "coordinate_origin": "top-left",
+        "coordinate_unit": "PDF point (1/72 inch)"
+      },
+      "source_sha256": "e15839189976f5a6a7d47216ad6d32e53c4fd62d3376f69be9d93e9fae36c59f",
+      "image_sha256": "fb8ae917c9aa500af8c04ba33cd0af79df1b97bb39d524bd7919bd253b15bc04",
+      "printed_page": 51,
+      "figure": "4.18"
+    },
+    {
+      "image": "figures/dc-dipstick-cad.png",
+      "source_pdf": "docs/instrumentation/dc-dipstick/designed_dc_dipstick_expanded.pdf",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        0.0,
+        97.0,
+        842.0,
+        501.0
+      ],
+      "transform": {
+        "operation": "render source page crop to PNG",
+        "scale": 2.0,
+        "coordinate_origin": "top-left",
+        "coordinate_unit": "PDF point (1/72 inch)"
+      },
+      "source_sha256": "97df6bd2e600a784d5c5b6e9db0ef8b0a70d3645b645cdc84a9025e60cd38efa",
+      "image_sha256": "4d014c52faaedc51716554b0562fce6e308f5143239d05f023e10c53cd216de9"
+    },
+    {
+      "image": "figures/noise-chain-configuration.png",
+      "source_pdf": "docs/instrumentation/noise-characterization/external_noise_identification_may2025.pdf",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        0.0,
+        0.0,
+        960.0093994140625,
+        540.0
+      ],
+      "transform": {
+        "operation": "render source page crop to PNG",
+        "scale": 2.0,
+        "coordinate_origin": "top-left",
+        "coordinate_unit": "PDF point (1/72 inch)"
+      },
+      "source_sha256": "591d15b85c8c452da4a539e0f18a733bacc511dfd61b8f81c1d93e85e84ad0a5",
+      "image_sha256": "5505d0f05d45be7211f9f3fc7293a1c52f9f73f8ac99d88f14e3acd16f0634ab",
+      "rendered_from_equivalent_copy": "docs/future-noise-operation/NoisePreparation_visible_slides.pdf",
+      "equivalence_note": "PDF page 7 renders identically in the canonical report and the annotated export used for this PNG."
+    }
+  ]
+}

@@ -1,41 +1,23 @@
-# External noise identification and noise-operation preparation
+# Measurement-chain noise characterization
 
-This folder documents setup-level noise checks for Josephson-ratchet noise
-operation.
+The **[May 2025 presentation — 30 pages](external_noise_identification_may2025.pdf)** records Alireza Jozani's setup-by-setup investigation of external noise sources in preparation for controlled noise-driven Josephson-ratchet experiments.
 
-The slide deck `external_noise_identification_may2025.pdf` is a May 2025
-presentation by Alireza Jozani. It connects the Josephson-ratchet/noise-operation
-motivation to practical identification of external noise sources in the
-measurement chain.
+## Reading guide
 
-## Scientific context
+| PDF pages | Investigation |
+|---|---|
+| 7 | Overall measurement-chain configuration. |
+| 8–12 | ADC baseline, current-source and amplifier contributions, gain dependence and measured bandwidth limitations. |
+| 13–18 | Generator and combined-chain configurations, signal statistics and spectra. |
+| 19–27 | Resistor comparisons, shorted dipstick and connected-dipstick configurations. |
+| 28–29 | Proposed readout improvements and amplifier options. |
 
-The associated Physical Review Applied paper demonstrates deterministic
-sine-drive rectification, loaded ratchet operation, and quasistatic Gaussian-noise
-rectification based on measured IVCs. This folder documents the complementary
-experimental task of identifying the laboratory noise contributions that would
-matter for direct noise-driven operation.
+These comparisons document practical noise-source isolation and readout development. Estimates and spectra belong to their stated gains, bandwidths and configurations. The proposed amplifier alternatives are recommendations in the historical report, not a record of purchased or commissioned equipment.
 
-## Covered setup components
+## Related material
 
-- ADC baseline noise;
-- voltage preamplifier and current-source contribution;
-- waveform generator contribution;
-- resistor thermal-noise estimates;
-- shorted-dipstick and connected-dipstick configurations;
-- suggested low-noise amplifier options.
+The [noise-preparation copy](../../future-noise-operation/noise_preparation_setup_characterization_may2025.pdf) is byte-identical to this presentation. The [annotated version](../../future-noise-operation/NoisePreparation_visible_slides.pdf) adds current-flow arrows on PDF p. 4; it contains the same study.
 
-## Relation to code
+The [summary CSV](../../future-noise-operation/Noise_Summary.csv) transcribes selected slide estimates. It is not raw measurement traces or a calibrated noise budget. [Acquisition scripts](../../../legacy/README.md) show the Python workflows; consult their [reproducibility notes](../../../REPRODUCIBILITY.md) before quantitative reuse.
 
-Relevant legacy scripts and notebooks include:
-
-- `legacy/original_root_scripts/IV_Script_ForNoise.py`
-- `legacy/original_root_scripts/understanding_random_signal_v9_legacy.py`
-- `notebooks/04_noise_signal_tests.ipynb`
-
-A small extracted summary table is stored in:
-
-- `data/processed/noise-budget/noise_source_summary_from_slides.csv`
-
-The extracted CSV is a presentation-level summary, not a replacement for raw
-measurement traces.
+[Research scope](../../../PROJECT_SCOPE.md) explains how this preparation relates to the earlier device results and the planned direct external-noise experiment.
