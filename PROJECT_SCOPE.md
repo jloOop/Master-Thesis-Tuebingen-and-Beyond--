@@ -8,10 +8,10 @@
 |---|---|
 | **Master's research, completed 2023** | *Josephson Ratchet Based on He-FIB Josephson Junction*, thesis dated 18 August 2023. Device characterization, asymmetric critical currents, deterministic rectification, and numerical stochastic-drive analysis. |
 | **Experimental doctoral research, 2023–2025** | Measurement-system development, Python acquisition and analysis, amplifier and noise characterization, and experimental preparation. The May 2025 slides document the measurement chain component by component. |
-| **Publication, 2025** | Collaborative results published in *Physical Review Applied* 24, 014041 on 22 July 2025, with equal contribution by Christoph Schmid and Alireza Jozani. |
+| **Publication, 2025** | The results of my master’s thesis were published in Physical Review Applied 24, 014041, on 22 July 2025, with equal contributions from Christoph Schmid and Alireza Jozani.|
 | **Research transition, 2025** | Doctoral research continued in theoretical and computational physics. This repository preserves the earlier experimental work; it is not the archive of the later theoretical dissertation. |
 
-The result of my master thesis. The research phases overlap with collaboration, writing, and publication. A publication date is not a measurement date, and these year-level labels do not specify employment-contract or administrative supervision dates.
+ The research phases overlap with collaboration, writing, and publication. A publication date is not a measurement date, and these year-level labels do not specify employment-contract or administrative supervision dates.
 
 ## What each kind of evidence establishes
 
